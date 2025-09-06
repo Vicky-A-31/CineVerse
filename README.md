@@ -1,4 +1,4 @@
-# MovieStream - Netflix-like Streaming Platform
+# CineVerse - Netflix-like Streaming Platform
 
 A full-stack movie streaming platform built with React, Node.js, and MongoDB. Features include user authentication, video streaming, content management, search functionality, and responsive design.
 
